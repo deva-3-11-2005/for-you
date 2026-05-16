@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Promise | Always There For You</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="custom-cursor"></div>
+    <div id="bg-image"></div>
+    <div id="bg-overlay"></div>
+    <div class="particles" id="particles"></div>
+
+    <main id="app">
+        <!-- Landing Section -->
+        <section id="hero" class="active">
+            <div class="content">
+                <h2 class="subtitle">En Sathiyam</h2>
+                <h1 class="title">Ovvoru Moochilum, Ovvoru Nodiyum.</h1>
+                <p class="description">Nee enga irundhalum, enna feel pannalum, naan unkooda dhan irukken. Eppavum.</p>
+                <button id="start-btn" class="glow-btn">Ulle Po</button>
+            </div>
+        </section>
+
+        <!-- Options Hub -->
+        <section id="hub">
+            <div class="hub-header">
+                <h2>Unakku thevapadum bothu naan irukken, un...</h2>
+            </div>
+            <div class="options-grid">
+                <div class="option-card" data-situation="kovam">
+                    <div class="card-inner">
+                        <span class="label">Kovam</span>
+                        <span class="icon">🔥</span>
+                    </div>
+                </div>
+                <div class="option-card" data-situation="tension">
+                    <div class="card-inner">
+                        <span class="label">Tension</span>
+                        <span class="icon">⚡</span>
+                    </div>
+                </div>
+                <div class="option-card" data-situation="bayam">
+                    <div class="card-inner">
+                        <span class="label">Bayam</span>
+                        <span class="icon">🌑</span>
+                    </div>
+                </div>
+                <div class="option-card" data-situation="pain">
+                    <div class="card-inner">
+                        <span class="label">Pain</span>
+                        <span class="icon">💔</span>
+                    </div>
+                </div>
+                <div class="option-card" data-situation="nothing">
+                    <div class="card-inner">
+                        <span class="label">Nothing</span>
+                        <span class="icon">🌌</span>
+                    </div>
+                </div>
+                <div class="option-card" data-situation="love">
+                    <div class="card-inner">
+                        <span class="label">Love</span>
+                        <span class="icon">💖</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail View (Dynamic) -->
+        <section id="detail-view">
+            <button class="back-btn">← Pinnaadi Po</button>
+            <div class="detail-content">
+                <h1 id="detail-title">Situation</h1>
+                <div class="glass-container">
+                    <p id="detail-text">Heartfelt message goes here...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
